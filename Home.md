@@ -18,7 +18,34 @@ We built a device that can measure the ripple current at the output of a buck co
 ### What Is It
 ### Pins
 ### Connections
-### Programming
+### IDE
+The STM32 can be programmed using the STM32 Cube IDE programmer which can be downloaded [here](https://www.st.com/en/development-tools/stm32cubeide.html#get-software). Version 1.15.0 was used to develop our code. You'll have to create a free STM32 account to connect to when you make your projects.  
+### Programming the STM32
+To program the STM32 a project must be created and the STLink must be connected to the Bluepill board via 4 pins. 
+##### Project Creation
+1. Open STM32 Cube IDE on your computer. 
+2. Login using the myST button at the top 
+
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/57bc4bb7-68a9-41ac-be0a-e86565126904)
+
+3. Go to File > New > STM32 Project
+
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/d88cf546-7820-4e21-b45a-c196ec0c7551)
+
+4. Search for the STM32F103C8T6 in the field labeled Commercial Part Number and select the device. 
+
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/3eb877bb-614f-4a7b-9dc1-8ca1d708b0d5)
+
+5. Click Next
+6. Create a name for your project and leave the other fields as their default. 
+
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/86b4eb3f-92f4-4921-9443-28e3b6b2fe88)
+
+7. Click finish and a new project will be created. The project should open your IOC file. 
+<br>Note: On step 3. you can also select to create a project from an existing IOC file. This is an option you can try with our ioc file, however, we didn't have much luck with this approach. 
+<br>Note: You can also import a project under Go to File > Import and try importing our project from there. 
+##### Uploading a Completed Project to the BluePill
+1. Once a program is completed and 
 
 ## Raspberry Pi
 ### Connections
