@@ -7,12 +7,30 @@ We built a device that can measure the ripple current at the output of a buck co
 # How To Use
 ## Buck Converter
 ### How It Works
+A DC-DC Buck converter is also known as a step-down converter because it reduces an input DC voltage to a lower DC voltage output. This is accomplished by using a transistor to switch between a high V and 0 V, and using a capacitor to slow the response down. By adjusting the duty cycle, you can control the output as seen below, where a 24 V signal is converted to 11.5 V.
+
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/85028735/1dfc8ad4-2659-46d2-a521-450546926b45)
+
+Because of the circuit’s design, a switching speed of 50 kHz will cause the output to oscillate with a peak to peak of about 100 mV at 50 kHz. This oscillation is what this project is aiming to detect. 
 ### Connections
+The buck converter shown below has the 24 V input on the left, and the output on the right. The output is connected in parallel with the load and the sampling circuit.
+
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/85028735/0bf289f8-c9e6-4931-8a58-1dbc57abcc0f)
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/85028735/82fd7a08-2c03-4e03-9aa0-1111de24e979)
 
 ## Signal Processing
 ### Why Is It Needed
-### High-pass
-### Instrumentation Amplifier
+The output of the buck converter has a 11.5 V offset and is oscillating at 100 mV. In order to make this design more widely applicable, we added a high-pass filter (HPF) and an amplifier. 
+### Wiring
+Our HPF design uses a 20 nF capacitor and a 10 kΩ resistor, yielding a cutoff frequency of 800 Hz. This makes it so that the oscillation is centered at 0V, removing the DC offset completely. We used an instrumentation amplifier to get the oscillation to range between 0 and 2 V. The wiring is shown below.
+
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/85028735/3292ac3e-3125-4bd6-b2cc-05f7bc890b4f)
+
+Amplifier: [Additional Info 1 | ](https://www.electroschematics.com/module/)
+[Additional Info 2 | ](https://protosupplies.com/product/ad620-instrumentation-amplifier-module/)
+[Amazon Link](https://a.co/d/e4ZOC5z)
+
+The amplifier has two potentiometers, one for the DC offset and one for the gain. **If the signal crosses 0, then the amp will not work**, hence the inclusion of the DC offset.
 
 ## STM32
 ### What Is It
