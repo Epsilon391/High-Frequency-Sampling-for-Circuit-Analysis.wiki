@@ -74,7 +74,7 @@ Note: If you plan to import our project follow steps 1-2 and go to File > Import
 
 <img src="https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/7e30e28d-391e-4121-8607-b750cccfc6bc" Alt="image" width = 50px>
 
-7. Leave the default settings and run to upload to the BluePill.
+7. Leave the default settings and press of to upload to the BluePill.
 
 ## Raspberry Pi
 ### Connections
