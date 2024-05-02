@@ -1,5 +1,5 @@
 # What Is The Goal Of The Project
-The goal is to find a method for circuit sampling that can produce usable data. This data is then compared with a model of the circuit to access component health. Since this is intended to be implemented in a power system, it should be able to sample high frequency signals.
+The goal is to find a method for circuit sampling that can produce usable data. This data is then compared with a model of the circuit to access component health. Since this is intended to be implemented in a power system, it should be able to sample high-frequency signals.
 
 # What Has Actually Been Accomplished
 We built a device that can measure the ripple current at the output of a buck converter.
@@ -42,8 +42,10 @@ To program the STM32 a project must be created and the STLink must be connected 
 <img src="https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/86b4eb3f-92f4-4921-9443-28e3b6b2fe88" Alt="image" width=500px>
 
 7. Click finish and a new project will be created. The project should open your IOC file. 
-<br>Note: On step 3. you can also select to create a project from an existing IOC file. This is an option you can try with our ioc file, however, we didn't have much luck with this approach. 
-<br>Note: You can also import a project under Go to File > Import and try importing our project from there. 
+<br>
+<br> Note: On step 3. you can also select to create a project from an existing IOC file. This is an option you can try with our ioc file, however, we didn't have much luck with this approach. 
+<br> 
+<br> Note: You can also import a project under Go to File > Import and try importing our project from there. 
 ##### Uploading a Completed Project to the BluePill
 1. Once a program is completed and 
 
