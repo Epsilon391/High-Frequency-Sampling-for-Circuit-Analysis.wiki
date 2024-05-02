@@ -5,6 +5,10 @@ The goal is to find a method for circuit sampling that can produce usable data. 
 We built a device that can measure the ripple current at the output of a buck converter.
 
 # How To Use
+## Overall Circuit Diagram
+
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/85028735/bf5dc3c0-9d6d-4712-908e-45927a6820ea)
+
 ## Buck Converter
 ### How It Works
 A DC-DC Buck converter is also known as a step-down converter because it reduces an input DC voltage to a lower DC voltage output. This is accomplished by using a transistor to switch between a high V and 0 V, and using a capacitor to slow the response down. By adjusting the duty cycle, you can control the output as seen below, where a 24 V signal is converted to 11.5 V.
