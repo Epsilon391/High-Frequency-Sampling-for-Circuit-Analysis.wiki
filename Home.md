@@ -31,7 +31,10 @@ The pins our project used are labeled in the following table:
 **Note: Make sure the Blue Pill board is also grounded to common ground at some point.**
 
 ### IOC Configuration
-IOC files are 
+IOC files are CubeMX original project files that contain setting information about your system setup. They are very important and slightly tricky to get the hang of so after downloading the IDE (next section) we highly encourage you to watch some beginner's videos if you don't understand how they work. 
+A basic explanation is that the file has a user interface to select pin configurations and details for peripherals like the ADC and UART. Take a look at our IOC file to see what settings we selected. 
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/bd52d3a5-c412-48f6-9df0-25cf62eb3175)
+
 
 ### IDE
 The STM32 can be programmed in the C language using the STM32 Cube IDE programmer which can be downloaded [here](https://www.st.com/en/development-tools/stm32cubeide.html#get-software). Version 1.15.0 was used to develop our code. You'll have to create a free STM32 account to connect to when you make your projects.  
