@@ -16,10 +16,24 @@ We built a device that can measure the ripple current at the output of a buck co
 
 ## STM32
 ### What Is It
-### Pins
-### Connections
+The STM32 is a family of microcontroller ICs from STMicroelectronics. Our project utilizes a BluePill development board with an STM32F103C8T6 IC on it that is reprogrammable, allowing users to program it for diverse applications. The chip was selected for its high processing speed, memory capacity, and peripherals such as the ADC and UART. 
+### Pins / IOC Configuration
+Our project was focused on utilizing the BluePill for its ADC and UART peripherals. The BluePill has two 12-bit resolution ADCs and three UART ports. 
+The pins our project used are labeled in the following table: 
+
+|  Blue Pill Pin  |      Use      |     Connected To    |
+| --------------- | ------------- | ------------------- |
+|        A1       |     ADC_1     |  Amp Singal Output  |
+|        A2       |   USART2_TX   |    USB to TTL RXD   |
+|        A3       |   USART2_RX   |    USB to TTL TXD   |
+|        G        |      GND      |    USB to TTL GND   |
+
+Note: Make sure the Blue Pill board is also grounded to common ground at some point. 
+
+IOC files are 
+
 ### IDE
-The STM32 can be programmed using the STM32 Cube IDE programmer which can be downloaded [here](https://www.st.com/en/development-tools/stm32cubeide.html#get-software). Version 1.15.0 was used to develop our code. You'll have to create a free STM32 account to connect to when you make your projects.  
+The STM32 can be programmed in the C language using the STM32 Cube IDE programmer which can be downloaded [here](https://www.st.com/en/development-tools/stm32cubeide.html#get-software). Version 1.15.0 was used to develop our code. You'll have to create a free STM32 account to connect to when you make your projects.  
 ### Programming the STM32
 To program the STM32 a project must be created and the STLink must be connected to the Bluepill board via 4 pins. 
 ##### Project Creation
