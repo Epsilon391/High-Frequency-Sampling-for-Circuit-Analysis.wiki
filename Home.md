@@ -30,16 +30,16 @@ To program the STM32 a project must be created and the STLink must be connected 
 
 3. Go to File > New > STM32 Project
 
-![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/d88cf546-7820-4e21-b45a-c196ec0c7551)
+<img src="https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/d88cf546-7820-4e21-b45a-c196ec0c7551" Alt="image" width=750px>
 
 4. Search for the STM32F103C8T6 in the field labeled Commercial Part Number and select the device. 
 
-![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/3eb877bb-614f-4a7b-9dc1-8ca1d708b0d5)
+<img src="https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/3eb877bb-614f-4a7b-9dc1-8ca1d708b0d5h" Alt="image" width=750px>
 
 5. Click Next
 6. Create a name for your project and leave the other fields as their default. 
 
-![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/86b4eb3f-92f4-4921-9443-28e3b6b2fe88)
+<img src="https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/86b4eb3f-92f4-4921-9443-28e3b6b2fe88" Alt="image" width=500px>
 
 7. Click finish and a new project will be created. The project should open your IOC file. 
 <br>Note: On step 3. you can also select to create a project from an existing IOC file. This is an option you can try with our ioc file, however, we didn't have much luck with this approach. 
