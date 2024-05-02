@@ -17,7 +17,7 @@ We built a device that can measure the ripple current at the output of a buck co
 ## STM32
 ### What Is It
 The STM32 is a family of microcontroller ICs from STMicroelectronics. Our project utilizes a BluePill development board with an STM32F103C8T6 IC on it that is reprogrammable, allowing users to program it for diverse applications. The chip was selected for its high processing speed, memory capacity, and peripherals such as the ADC and UART. 
-### Pins / IOC Configuration
+### Pins
 Our project was focused on utilizing the BluePill for its ADC and UART peripherals. The BluePill has two 12-bit resolution ADCs and three UART ports. 
 The pins our project used are labeled in the following table: 
 
@@ -28,8 +28,9 @@ The pins our project used are labeled in the following table:
 |        A3       |   USART2_RX   |    USB to TTL TXD   |
 |        G        |      GND      |    USB to TTL GND   |
 
-Note: Make sure the Blue Pill board is also grounded to common ground at some point. 
+**Note: Make sure the Blue Pill board is also grounded to common ground at some point.**
 
+### IOC Configuration
 IOC files are 
 
 ### IDE
@@ -88,7 +89,9 @@ Note: If you plan to import our project follow steps 1-2 and go to File > Import
 
 <img src="https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/7e30e28d-391e-4121-8607-b750cccfc6bc" Alt="image" width = 50px>
 
-7. Leave the default settings and press of to upload to the BluePill.
+7. Leave the default settings and press ok to upload to the BluePill.
+
+Note: If you get an error about the STLink firmware not being upgraded try the following video: [STM32GC102CB ST-Link v2 clone - How to Upgrade Firmware](https://www.youtube.com/watch?v=RDrvFFXttAE)
 
 ## Raspberry Pi
 ### Connections
