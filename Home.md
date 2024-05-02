@@ -45,7 +45,7 @@ To program the STM32 a project must be created and the STLink must be connected 
 <br>
 <br> Note: On step 3. you can also select to create a project from an existing IOC file. This is an option you can try with our ioc file, however, we didn't have much luck with this approach. 
 <br> 
-<br> Note: You can also import a project under File > Import and try importing our project from there. 
+<br> Note: You can also import a project under File > Import > General > Existing Projects into Workspace 
 ##### Uploading a Completed Project to the BluePill
 1. Once all code has been completed click the hammer button in the tool tray to build your project. 
 
