@@ -23,6 +23,9 @@ The STM32 can be programmed using the STM32 Cube IDE programmer which can be dow
 ### Programming the STM32
 To program the STM32 a project must be created and the STLink must be connected to the Bluepill board via 4 pins. 
 ##### Project Creation
+Note: If you plan to import our project follow steps 1-2 and go to File > Import > General > Existing Projects into Workspace to select our project from the location in your file system.
+
+<br> If you plan to create a new project: 
 1. Open STM32 Cube IDE on your computer. 
 2. Login using the myST button at the top 
 
@@ -43,17 +46,35 @@ To program the STM32 a project must be created and the STLink must be connected 
 
 7. Click finish and a new project will be created. The project should open your IOC file. 
 <br>
-<br> Note: On step 3. you can also select to create a project from an existing IOC file. This is an option you can try with our ioc file, however, we didn't have much luck with this approach. 
-<br> 
-<br> Note: You can also import a project under File > Import > General > Existing Projects into Workspace
+<br> Note: On step 3. you can also select to create a project from an existing IOC file. This is an option you can try with our ioc file, however, we didn't have much luck with this approach.
  
 ##### Uploading a Completed Project to the BluePill
 1. Once all code has been completed click the hammer button in the tool tray to build your project. 
 
 <img src="https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/eeb17c43-f343-4139-bf46-ce9af1219249" Alt="image" width = 50px>
 
-2. If the project is built correctly 
- 
+2. If the project is built correctly, you will get a message similar to this one.
+
+<img src="https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/f9e2ab60-e00f-4704-9f32-ac494791bdc5" Alt="image" width = 750px>
+
+3. Once the project is built, connect STLink pins to the corresponding pins on the Blue pill based on the following table
+
+|  Blue Pill Pin  |  ST-Link Pin  |   
+| --------------- | ------------- | 
+|      SWCLK      |       2       |
+|      SWDIO      |       4       |
+|       GND       |       6       |
+|      3.3V       |       8       |
+
+![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/03caa2b2-14ac-4f46-9064-602eb531f05a)
+
+4. Ensure the BluePill is properly grounded
+5. Plug in the STLink to a USB port on your computer
+6. Press the green run button in the tool tray.
+
+<img src="https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/92696445/7e30e28d-391e-4121-8607-b750cccfc6bc" Alt="image" width = 50px>
+
+7. Leave the default settings and run to upload to the BluePill.
 
 ## Raspberry Pi
 ### Connections
