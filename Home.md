@@ -121,7 +121,28 @@ Note: If you plan to import our project follow steps 1-2 and go to File > Import
 Note: If you get an error about the STLink firmware not being upgraded try the following video: [STM32GC102CB ST-Link v2 clone - How to Upgrade Firmware](https://www.youtube.com/watch?v=RDrvFFXttAE)
 
 ## Raspberry Pi
+Our Raspberry Pi's purpose is to read and display the data from our collection method for later post-processing and failure identification. 
 ### Connections
+The external connections for our setup of the RaspberryPi is as follows: 
+
+|  Raspberry Pi   | External Connection |   
+| --------------- | ------------------- | 
+|    USB Port     |      keyboard       |
+|    USB Port     |        mouse        |
+|    USB Port     |  USB to TTL Module  |
+|    HDMI Port    |  HDMI Computer Port |
+|  Micro USB Port |  Computer USB Port  |
+
+Note: The external connections for the USB to TTL module can be found in the STM32 section
 ### Programming
+Our design features a Python script that opens a UART port and reads data as comma-separated values. This data is stored in a CSV file on the Pi board and the file's data is read and graphed to the screen. Additionally, this graph contains the simulated results from our MATLAB created simulation, so the values can be compared.  
+
+After the data is read, the following calculations are performed on the raw ADC values: 
+
+$$ {ADC \ Value \over (4096.0 * 3.33 * 2 * 90.0 / 1640.0)} $$
+
+* The value is divided by 4096.0 since the ADC has a 12-bit resolution
+* The value is divided by 3.33 * 2 
+* The value is divided by
 
 # Future Work
