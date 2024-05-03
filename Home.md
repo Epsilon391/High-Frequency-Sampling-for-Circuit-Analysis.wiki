@@ -135,14 +135,19 @@ The external connections for our setup of the RaspberryPi is as follows:
 
 Note: The external connections for the USB to TTL module can be found in the STM32 section
 ### Programming
-Our design features a Python script that opens a UART port and reads data as comma-separated values. This data is stored in a CSV file on the Pi board and the file's data is read and graphed to the screen. Additionally, this graph contains the simulated results from our MATLAB created simulation, so the values can be compared.  
+Our design features a Python script on the Raspberry Pi (ECE_449_RW_to_CSV.py) that opens a UART port and reads data as comma-separated values. This data is stored in a CSV file on the Pi board and the file's data is read and graphed to the screen. Additionally, this graph contains the simulated results from our MATLAB-created simulation, so the values can be compared.  
 
 After the data is read, the following calculations are performed on the raw ADC values: 
 
 $$ {ADC \ Value \over (4096.0 * 3.33 * 2 * 90.0 / 1640.0)} $$
 
 * The value is divided by 4096.0 since the ADC has a 12-bit resolution
-* The value is divided by 3.33 * 2 
-* The value is divided by
+* The value is divided by 3.33 * 2 because the ADC expects a range of +/ 3.3 Volts
+* The value is divided by 90.0 / 1640.0 to account for our amplifier gain
+
+Running the code: 
+1. Press run 
+2. The user is prompted to press s on the keyboard to receive info. 
+3. After sending an 's' via the keyboard, the results are processed and displayed on the screen. 
 
 # Future Work
