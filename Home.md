@@ -153,7 +153,9 @@ Running the code:
 # Future Work
 
 ## Big Picture
-Currently the system is capable of simulating a buck converter and the capacitor ripple and measuring 20 samples per period from the physical circuit. The raspberry pi then can display both the simulation values and measurements. The future goal of this project is to create a system which can simulate many types of power conversion circuits and then compare those results with measurement from multiple types of components. Finally the system could be capable of predicting and identifying when a circuit will fail.
+Currently this system is capable of simulating a buck converter and it's capacitor ripple and then measure 20 samples per period. The raspberry pi can display both the simulation values and measurements. 
+
+The future goal of this project is to create a system which can simulate many types of power conversion circuits and then compare those results with measurements from multiple types of components. The system should be capable of predicting and identifying when a circuit will fail.
 
 ### Requirements
 
