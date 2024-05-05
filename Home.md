@@ -151,3 +151,23 @@ Running the code:
 3. After sending an 's' via the keyboard, the results are processed and displayed on the screen. 
 
 # Future Work
+
+## Big Picture
+Currently the system is capable of simulating a buck converter and the capacitor ripple and measuring 20 samples per period from the physical circuit. The raspberry pi then can display both the simulation values and measurements. The future goal of this project is to create a system which can simulate many types of power conversion circuits and then compare those results with measurement from multiple types of components. Finally the system could be capable of predicting and identifying when a circuit will fail.
+
+### Requirements
+
+1. Create a modular simulation which is customizable to simulate multiple types of power conversion circuits
+2. Create a measuring system which can accurately sample voltages at a high frequency
+3. Create a system capable of identifying and predicting failure for multiple types of components on power conversion circuits
+
+### Potential Upgrades For The Current System
+
+1. Upgrade the simulation to support other types of power conversion circuits
+2. Improve the physical measuring circuit by using a PCB or perf board to connect the filter, high precision amplifier and STM32
+3. Improve the resolution of the measuring circuit by replacing the STM32 with a board with an ADC that can sample at a higher rate
+4. Improve the resolution by collecting samples from multiple periods and using a regression across all of the sampled periods
+5. Create and test a system to predict circuit failure and alert the user to replace failing components
+
+
+
