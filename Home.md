@@ -23,6 +23,7 @@ The buck converter shown below has the 24 V input on the left, and the output on
 ![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/85028735/82fd7a08-2c03-4e03-9aa0-1111de24e979)
 
 ## Signal Processing
+[Amazon Link](https://a.co/d/e4ZOC5z)
 ### Why Is It Needed
 The output of the buck converter has a 11.5 V offset and is oscillating at 100 mV. In order to make this design more widely applicable, we added a high-pass filter (HPF) and an amplifier. 
 ### Wiring
@@ -31,12 +32,12 @@ Our HPF design uses a 20 nF capacitor and a 10 kΩ resistor, yielding a cutoff 
 ![image](https://github.com/Epsilon391/High-Frequency-Sampling-for-Circuit-Analysis/assets/85028735/3292ac3e-3125-4bd6-b2cc-05f7bc890b4f)
 
 Amplifier: [Additional Info 1 | ](https://www.electroschematics.com/module/)
-[Additional Info 2 | ](https://protosupplies.com/product/ad620-instrumentation-amplifier-module/)
-[Amazon Link](https://a.co/d/e4ZOC5z)
+[Additional Info 2](https://protosupplies.com/product/ad620-instrumentation-amplifier-module/)
 
 The amplifier has two potentiometers, one for the DC offset and one for the gain. **If the signal crosses 0, then the amp will not work**, hence the inclusion of the DC offset.
 
 ## STM32
+[Amazon Link](https://a.co/d/2km0XHy)
 ### What Is It
 The STM32 is a family of microcontroller ICs from STMicroelectronics. Our project utilizes a BluePill development board with an STM32F103C8T6 IC on it that is reprogrammable, allowing users to program it for diverse applications. The chip was selected for its high processing speed, memory capacity, and peripherals such as the ADC and UART. 
 ### Pins
