@@ -38,6 +38,7 @@ The amplifier has two potentiometers, one for the DC offset and one for the gain
 
 ## STM32
 STM32 Blue Pill: [Amazon Link](https://a.co/d/2km0XHy)
+USB to ttl: [Amazon Link](https://a.co/d/2wUtLAv)
 ### What Is It
 The STM32 is a family of microcontroller ICs from STMicroelectronics. Our project utilizes a BluePill development board with an STM32F103C8T6 IC on it that is reprogrammable, allowing users to program it for diverse applications. The chip was selected for its high processing speed, memory capacity, and peripherals such as the ADC and UART. 
 ### Pins
